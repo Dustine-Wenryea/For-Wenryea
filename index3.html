@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="wen3.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <p class="subtitle">A COLLECTION OF US</p>
+
+            <h1>Our Little Adventures</h1>
+
+            <p class="description">
+                Every little moment with you becomes a memory worth keeping. ♡
+            </p>
+
+            <div class="heart">♡ ─── ✧ ─── ♡</div>
+        </header>
+
+
+        <div class="gallery">
+
+            <div class="memory">
+                <img src="duo.png" alt="Our gaming memory">
+
+                <div class="caption">
+                    <h2>Our First Adventures</h2>
+                    <p>Every game is better when I'm with you.</p>
+                </div>
+            </div>
+
+
+            <div class="memory">
+                <img src="team.png" alt="Our characters">
+
+                <div class="caption">
+                    <h2>Side by Side</h2>
+                    <p>My favorite teammate, always.</p>
+                </div>
+            </div>
+
+
+            <div class="memory">
+                <img src="gag.png" alt="Our dancing memory">
+
+                <div class="caption">
+                    <h2>Little Happy Moments</h2>
+                    <p>It's the little things that make everything special.</p>
+                </div>
+            </div>
+
+
+            <div class="memory">
+                <img src="gag1.png" alt="Our adventure">
+
+                <div class="caption">
+                    <h2>Just You and Me</h2>
+                    <p>Making memories, one adventure at a time.</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <footer>
+            <div class="heart"></div>
+
+            <h2>More memories to come...</h2>
+
+            <p>I'm glad I get to share these little adventures with you.</p>
+
+          <a href="index.html"><h3>Forever your favorite teammate.</h3></a>
+        </footer>
+
+    </div>
+
+
+    <div class="viewer" id="viewer" onclick="closeImage()">
+        <span class="close">&times;</span>
+        <img id="largeImage" src="" alt="Expanded memory">
+    </div>
+
+
+    <script>
+        const pictures = document.querySelectorAll(".memory img");
+
+        pictures.forEach(img => {
+            img.addEventListener("click", function() {
+                document.getElementById("viewer").style.display = "flex";
+                document.getElementById("largeImage").src = this.src;
+            });
+        });
+
+        function closeImage() {
+            document.getElementById("viewer").style.display = "none";
+        }
+    </script>
+<script>
+document.querySelectorAll('a').forEach(link => {
+
+    link.addEventListener('click', function(e) {
+
+        const href = this.getAttribute('href');
+
+        if (href && !href.startsWith('#')) {
+            e.preventDefault();
+
+            document.body.classList.add('fade-out');
+
+            setTimeout(() => {
+                window.location.href = href;
+            }, 800);
+        }
+
+    });
+
+});
+</script>
+</body>
+</html>
+

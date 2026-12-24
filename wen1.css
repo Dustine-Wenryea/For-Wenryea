@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("background3.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 1;
+    transition: opacity 0.8s ease;
+    height: 100vh;
+    background: #f8d7e8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.flower {
+    width: min(85vw, 700px);
+    height: auto;
+
+    animation: flowerAppear 2s ease forwards;
+}
+
+h1 {
+    font-family: 'Parisienne', cursive;
+    font-size: clamp(55px, 16vw, 85px);
+    font-weight: normal;
+    
+
+    color: #a64d70;
+
+    opacity: 0;
+    animation: textAppear 2s ease forwards;
+    animation-delay: 1.5s;
+}
+
+p {
+    font-family: 'Parisienne', cursive;
+    font-size: 30px;
+    color: #b76e8a;
+
+    opacity: 0;
+    animation: textAppear 2s ease forwards;
+    animation-delay: 2.5s;
+}
+
+@keyframes flowerAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes textAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        letter-spacing: 8px;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 1px;
+    }
+}

@@ -1,0 +1,38 @@
+body {
+    background-image: url("background3.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-family: 'parisienne', cursive;
+  font-size: 75px;
+    font-weight: normal;
+  
+}
+
+img {
+    width: 35%;
+    height: 35%;
+    display: block;
+    margin: auto;
+    cursor: pointer;
+}
+
+p {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-family: 'sacramento', cursive;
+}
+

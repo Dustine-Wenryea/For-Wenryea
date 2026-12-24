@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #541d2b,
+        #8b3548,
+        #541d2b
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 15px;
+    overflow-x: hidden;
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+.letter-container {
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.letter {
+    background: #fffaf0;
+    padding: 45px 35px;
+
+    border: 3px double #c5a15b;
+    outline: 5px solid #fffaf0;
+    outline-offset: 5px;
+
+    box-shadow:
+        0 15px 40px #21081180,
+        inset 0 0 30px #e8d7b5;
+
+    position: relative;
+}
+
+.letter h1 {
+    font-family: 'Parisienne', cursive;
+    font-size: clamp(38px, 10vw, 65px);
+    font-weight: normal;
+    text-align: center;
+    color: #8b263d;
+}
+
+.letter h2 {
+    font-family: 'Parisienne', cursive;
+    font-size: 35px;
+    font-weight: normal;
+    text-align: center;
+    color: #a77b38;
+}
+
+.decoration {
+    text-align: center;
+    color: #b28b4e;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.bottom {
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+.line {
+    width: 70%;
+    height: 1px;
+    background: #c5a15b;
+    margin: 25px auto;
+}
+
+.message {
+    margin-top: 25px;
+}
+
+.message p {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #51323a;
+    text-align: justify;
+    margin-bottom: 22px;
+}
+
+.message .ending {
+    text-align: center;
+    color: #8b263d;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.signature {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.signature p {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    color: #80515a;
+}
+
+.signature h2 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.snow {
+    position: fixed;
+    top: -30px;
+    left: 15%;
+    color: #fff1d4;
+    font-size: 25px;
+    animation: falling 8s linear infinite;
+    pointer-events: none;
+}
+
+.snow2 {
+    left: 55%;
+    animation-delay: 3s;
+    font-size: 18px;
+}
+
+.snow3 {
+    left: 85%;
+    animation-delay: 5s;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .letter {
+        padding: 30px 22px;
+    }
+
+    .message p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .letter h2 {
+        font-size: 30px;
+    }
+}
+
+
+
